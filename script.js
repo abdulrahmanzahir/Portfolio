@@ -383,17 +383,17 @@ function initTypingEffect() {
     
     if (!typingElement) return;
     
-    const codeSnippet = `# AI/ML Engineer
+    const codeSnippet = `# Data Management Consultant | AI Engineer
 
-import coffee
+from informatica import catalog, governance
 from brain import ideas
 
 while coffee.level > 0:
-    ideas.generate()
-    bugs.fix()
-    models.train()
-    
-if success:
+    data = catalog.scan(sources)
+    governance.classify(data)
+    models.train(data)
+
+if data.quality == "trusted":
     print("Let's build something cool!")
 else:
     coffee.refill()`;
