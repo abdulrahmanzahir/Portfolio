@@ -149,7 +149,7 @@ This portfolio is an original work created by Abdulrahman Zahir.
 
 ## 🤝 Contact
 
-- **Email**: abdulrahman.hosamaddin@gmail.com
+- **Email**: abdulrahman.sa.zahir@gmail.com
 - **LinkedIn**: [abdulrahmanzahir](https://linkedin.com/in/abdulrahmanzahir)
 - **GitHub**: [abdulrahmanzahir](https://github.com/abdulrahmanzahir)
 - **Location**: Jeddah, Saudi Arabia

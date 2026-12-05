@@ -13,7 +13,6 @@ document.addEventListener('DOMContentLoaded', () => {
     initTypingEffect();
     initBackToTop();
     initSmoothScroll();
-    initCursorEffect();
 });
 
 // ===== NAVIGATION =====
@@ -620,7 +619,7 @@ console.log(`
 - Semantic HTML5
 
 %cInterested in the code? Let's connect!
-📧 abdulrahman.hosamaddin@gmail.com
+📧 abdulrahman.sa.zahir@gmail.com
 💼 https://linkedin.com/in/abdulrahmanzahir
 
 `,
